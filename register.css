@@ -1,0 +1,92 @@
+.section{
+    margin-top: 50px;
+    margin-left:65px;
+    margin-right: 62px; 
+}
+
+.reg-sec{
+    display: flex;
+    
+}
+.reg-img{
+    width:7.6rem;
+    margin-left:80px;
+    margin-bottom: 15px;
+}
+
+.reg-btn{
+    
+    /* width:5.2rem; */
+    /* align-items: center; */
+}
+
+.reg-class{
+    display: flex;
+    justify-content: space-between;
+    /* gap:40px; */
+}
+.hclass{
+    font-family: sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    padding-left: 84px;
+    
+}
+.pclass{
+    padding-left: 2px;
+    font-family:'Times New Roman', Times, serif
+    /* font-size: 95px; */
+    gap:10px;
+    padding-bottom: 7px;
+    
+    color: rgb(79, 79, 79);
+    font-weight:290;
+}
+label{
+
+    font-family:;
+    padding-bottom: 3.5px;
+    color: rgb(79, 79, 79);
+
+}
+input{
+    margin-top: 5px;
+    margin-bottom: 18px;
+    padding-bottom: 15px;
+    padding-right: 400px;
+    border:1 solid;
+    color: rgb(79, 79, 79);
+
+    /* border-radius: 3px; */
+}
+.rclass{
+    text-decoration: underline;
+    color: rgb(79, 79, 79);
+}
+.img{
+    height: 800px;
+    /* position: sticky; */
+    /* top:0; */
+    /* position: fixed; */
+
+}
+
+.reg-btn button{
+    border: none;
+    /* display: inline-block; */
+    padding: 5px 7px;
+    background-color: rgb(247, 130, 130);
+    color: #ffffff;
+    /* color: var(--clr-white); */
+    border-radius:4px;
+    text-decoration: none; 
+    font-size: 24px;
+    font-weight: 400;
+    font-family:'Times New Roman', Times, serif ;
+    /* margin-top: 30px; */
+}
+
+.reg-btn button:hover{
+    cursor: pointer;
+    background-color: rgb(232, 125, 125);;
+}

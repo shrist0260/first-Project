@@ -1,0 +1,155 @@
+.div{
+    margin: 0 155px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.fimg{
+    width:5.5rem;
+
+}
+.hello{
+    
+        border: 2px solid;
+        display: inline-block;
+        padding: 0.35rem 1rem;
+        background-color: var(--clr-main);
+       color: rgb(133, 40, 40);
+        border-radius: 0.3rem;
+        text-decoration: none;
+} 
+.hello:hover{
+    cursor: pointer;
+    background-color: rgb(218, 47, 47);
+    color: #f0f8ff;
+} 
+.bone{
+    background-color: #f0f8ff;
+    padding-left: 260px;
+    padding-right: 200px;
+    width: 5rem;
+    /* height: 550px; */
+}
+.img{
+    width:45rem;
+}
+.btwo{
+    padding-left: 115px;
+    padding-right: 115px;
+    padding-bottom: 50px;;
+    background-color: #f0f8ff;
+}
+.divtwo{
+
+    display: grid;
+    grid-template-columns: auto auto;
+
+    /* border: 1px solid white; */
+    border-radius: 5px;
+    box-shadow: 1px 1px rbg(100 100 111);
+    background-color:white;
+    
+
+}
+.ctwo{
+    padding-left: 30px;
+    padding-right: 18px;
+    font-size: large;
+    /* gap:50px; */
+}
+.pone{
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: 4000;
+    font-weight: 4000;
+    text-gap:20px;
+}
+
+
+/* footer */
+
+
+.class10{
+    display: flex;
+    gap: 120px;
+    margin-top: 80px;
+}
+
+.box{
+    width:20%;
+}
+.image10 img{
+
+    width:5.5rem;
+    align-items: center;
+
+}
+.comb{
+    display:flex
+}
+.limg{
+    width: 14px;
+   
+}
+
+.txet10{
+    margin-top: 20px;
+    color: #3a3939;
+    font-size: 18px;
+    
+}
+
+.icon{
+    margin-top: 20px;
+}
+
+.box0{
+    margin-left: 100px;
+}
+
+ ul{
+    padding: 0px;
+}
+
+ul li{
+    padding-bottom: 10px;
+}
+
+.comb{
+    margin-bottom: 10px;
+    gap: 16px;
+}
+
+
+.box3{
+    margin-right: 100px;
+}
+
+.while{
+    font-size: 24px;
+    font-weight: 400;
+    color: #3a3939;
+}
+
+.while1{
+    font-size: 24px;
+    font-weight: 400;
+    color: #3a3939;
+}
+
+.iconsub{
+    color: #3a3939;
+    font-size: 18px;
+}
+
+li{
+    color: #3a3939;
+    font-size: 18px;
+}
+
+
+
+

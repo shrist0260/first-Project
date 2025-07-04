@@ -1,0 +1,139 @@
+.full{
+    margin: 0 155px;
+}
+
+.div{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.fimg{
+    width:5.5rem;
+
+}
+.hello{
+    
+        border: 2px solid;
+        display: inline-block;
+        padding: 0.35rem 1rem;
+        background-color: var(--clr-main);
+       color: rgb(133, 40, 40);
+        border-radius: 0.3rem;
+        text-decoration: none;
+}  
+.hello:hover{
+        cursor: pointer;
+        background-color: rgb(218, 47, 47);
+        color: #f0f8ff;
+}
+
+.fh1{
+    margin:0 255px;
+    margin-top: 55px;
+    /* font-size: larger;   */
+    font-size: 35px;  
+    
+    
+    
+    
+}
+
+
+.class{
+    margin-top: 25px;
+    /* color: rgb(56, 55, 55); */
+
+}
+
+.fclass{
+    display: flex;
+    justify-content: space-between
+    
+}
+
+
+.fimg{
+    /* width:25px; */
+
+    /* height:5px; */
+    
+}
+.class10{
+    display: flex;
+    gap: 120px;
+    margin-top: 80px;
+}
+
+.box{
+    width:20%;
+}
+.image10 img{
+
+    width:5.5rem;
+    align-items: center;
+
+}
+.comb{
+    display:flex
+}
+.limg{
+    width: 14px;
+   
+}
+
+.txet10{
+    margin-top: 20px;
+    color: #3a3939;
+    font-size: 18px;
+    
+}
+
+.icon{
+    margin-top: 20px;
+}
+
+.box0{
+    margin-left: 100px;
+}
+
+ ul{
+    padding: 0px;
+}
+
+ul li{
+    padding-bottom: 10px;
+}
+
+.comb{
+    margin-bottom: 10px;
+    gap: 16px;
+}
+
+
+.box3{
+    margin-right: 100px;
+}
+
+.while{
+    font-size: 24px;
+    font-weight: 400;
+    color: #3a3939;
+}
+
+.while1{
+    font-size: 24px;
+    font-weight: 400;
+    color: #3a3939;
+}
+
+.iconsub{
+    color: #3a3939;
+    font-size: 18px;
+}
+
+li{
+    color: #3a3939;
+    font-size: 18px;
+}
